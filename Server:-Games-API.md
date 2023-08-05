@@ -3,7 +3,7 @@ URL: `https://api.lynxgamestore.com/games/upload`<br />
 Method: `POST`<br />
 Encoding: `multipart/form-data`
 
-This API requires a `sessionid` with an authenticated user. That way, the server will know and assign the current user as the creator. Learn how to get an authenticated `sessionid` in the Authentication API documentation.
+This API requires a `sessionid` with an authenticated user. That way, the server will know and assign the current user as the creator. Learn how to get an authenticated `sessionid` in the [Authentication API](https://github.com/RARM/Lynx/wiki/Server:-Authentication-API) documentation.
 
 ```
 curl -X POST -H "Cookie: sessionid=<your_sessionid>" -F "name=<game_title>" -F "description=<description>" -F 'gbin=@<path_to_zip_file>' https://api.lynxgamestore.com/games/upload
